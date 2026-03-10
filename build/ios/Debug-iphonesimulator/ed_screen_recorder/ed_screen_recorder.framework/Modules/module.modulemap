@@ -1,0 +1,11 @@
+framework module ed_screen_recorder {
+  umbrella header "ed_screen_recorder-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module ed_screen_recorder.Swift {
+  header "ed_screen_recorder-Swift.h"
+  requires objc
+}
